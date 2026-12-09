@@ -34,13 +34,15 @@ The goal is to explore patient information, hospital admissions, medical departm
 5. Data Visualization
 6. Healthcare Insights
 
-## 📊 Analysis Areas
+## 📊 Analysis Areas & Charts
 
-- Patient Analysis
-- Admission Trends
-- Hospital Performance
-- Department Analysis
-- Billing Analysis
+- Patients count by Medical Condition
+- Age group
+- Patient Gender Analysis
+- Blood Type
+- Top 10 Hospitals
+- Insurance Providers
+- Admission Types
 
 ## 📈 Expected Outcome
 
