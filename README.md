@@ -1,4 +1,3 @@
-# Healthcare-Data-Analysis-Visualization
 # Healthcare Data Analysis & Visualization
 
 ## 📌 Project Overview
